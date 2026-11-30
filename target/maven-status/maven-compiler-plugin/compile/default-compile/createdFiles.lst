@@ -1,0 +1,10 @@
+padroescomportamentais/searchfilter/LessThanExpression.class
+padroescomportamentais/searchfilter/Catalog.class
+padroescomportamentais/searchfilter/GreaterThanExpression.class
+padroescomportamentais/searchfilter/EqualsExpression.class
+padroescomportamentais/searchfilter/Book.class
+padroescomportamentais/searchfilter/QueryParser.class
+padroescomportamentais/searchfilter/AndExpression.class
+padroescomportamentais/searchfilter/NotExpression.class
+padroescomportamentais/searchfilter/Expression.class
+padroescomportamentais/searchfilter/OrExpression.class

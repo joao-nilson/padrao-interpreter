@@ -1,0 +1,10 @@
+/home/si/Documents/uf/AspAvancEngSoft/interpreter/padroes-projeto-novos/src/main/java/padroescomportamentais/searchfilter/AndExpression.java
+/home/si/Documents/uf/AspAvancEngSoft/interpreter/padroes-projeto-novos/src/main/java/padroescomportamentais/searchfilter/Book.java
+/home/si/Documents/uf/AspAvancEngSoft/interpreter/padroes-projeto-novos/src/main/java/padroescomportamentais/searchfilter/Catalog.java
+/home/si/Documents/uf/AspAvancEngSoft/interpreter/padroes-projeto-novos/src/main/java/padroescomportamentais/searchfilter/EqualsExpression.java
+/home/si/Documents/uf/AspAvancEngSoft/interpreter/padroes-projeto-novos/src/main/java/padroescomportamentais/searchfilter/Expression.java
+/home/si/Documents/uf/AspAvancEngSoft/interpreter/padroes-projeto-novos/src/main/java/padroescomportamentais/searchfilter/GreaterThanExpression.java
+/home/si/Documents/uf/AspAvancEngSoft/interpreter/padroes-projeto-novos/src/main/java/padroescomportamentais/searchfilter/LessThanExpression.java
+/home/si/Documents/uf/AspAvancEngSoft/interpreter/padroes-projeto-novos/src/main/java/padroescomportamentais/searchfilter/NotExpression.java
+/home/si/Documents/uf/AspAvancEngSoft/interpreter/padroes-projeto-novos/src/main/java/padroescomportamentais/searchfilter/OrExpression.java
+/home/si/Documents/uf/AspAvancEngSoft/interpreter/padroes-projeto-novos/src/main/java/padroescomportamentais/searchfilter/QueryParser.java
